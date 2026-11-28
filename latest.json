@@ -1,10 +1,10 @@
 {
-  "packageName": "studio.cortelocal",
-  "versionName": "0.5.2",
-  "notes": "Animaciones suaves al abrir, entrar y volver de proyectos, y abrir o cerrar paneles. Respeta la opción de Android para desactivar animaciones.",
+  "apkUrl": "https://github.com/renzocortezballardo/CorteLocal-downloads/releases/download/v0.5.3/CorteLocal.apk",
+  "versionCode": 10,
+  "bytes": 70072275,
   "schema": 1,
-  "versionCode": 9,
-  "sha256": "9ec34c778e7fdf4e2dc7031db9192c322296b60bb8a11bfe8226c7c72e1f94cf",
-  "bytes": 70178108,
-  "apkUrl": "https://github.com/renzocortezballardo/CorteLocal-downloads/releases/download/v0.5.2/CorteLocal.apk"
+  "versionName": "0.5.3",
+  "packageName": "studio.cortelocal",
+  "sha256": "602703cd9bbbfd86d9fcc7566c328f08bb7e291c024d343ba15e27707a4e546e",
+  "notes": "Pantallas minimalistas en negro y blanco, menos tarjetas y controles más discretos. Vista previa vertical corregida y ampliada. Llenar el cuadro activado por defecto para nuevos cortes."
 }
