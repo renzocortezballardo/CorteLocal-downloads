@@ -2,7 +2,7 @@
   "schema": 1,
   "bytes": 70068132,
   "versionName": "0.5.1",
-  "apkUrl": "https://github.com/renzocortezballardo/CorteLocal-downloads/releases/download/untagged-b24e5498772d7a1dd835/CorteLocal-0.5.1-debug.apk",
+  "apkUrl": "https://github.com/renzocortezballardo/CorteLocal-downloads/releases/download/v0.5.1/CorteLocal.apk",
   "versionCode": 8,
   "notes": "Actualizaciones automáticas al abrir, sin cuentas ni tokens. Biblioteca de proyectos y creación de clips por pasos.",
   "packageName": "studio.cortelocal",
