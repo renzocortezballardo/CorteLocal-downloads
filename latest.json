@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://github.com/renzocortezballardo/CorteLocal-downloads/releases/download/v0.5.3/CorteLocal.apk",
-  "versionCode": 10,
-  "bytes": 70072275,
-  "schema": 1,
-  "versionName": "0.5.3",
+  "apkUrl": "https://github.com/renzocortezballardo/CorteLocal-downloads/releases/download/v0.6.0/CorteLocal.apk",
   "packageName": "studio.cortelocal",
-  "sha256": "602703cd9bbbfd86d9fcc7566c328f08bb7e291c024d343ba15e27707a4e546e",
-  "notes": "Pantallas minimalistas en negro y blanco, menos tarjetas y controles más discretos. Vista previa vertical corregida y ampliada. Llenar el cuadro activado por defecto para nuevos cortes."
+  "schema": 1,
+  "versionName": "0.6.0",
+  "notes": "Galería de clips con miniaturas reales y duración. Toca uno para verlo en grande. Opciones de edición en un panel separado, con Guardar y Subtítulos a mano.",
+  "versionCode": 11,
+  "sha256": "776ab90449b45261e3431d8128d6a27768d864858163073989ba87fd92e834e9",
+  "bytes": 70084131
 }
