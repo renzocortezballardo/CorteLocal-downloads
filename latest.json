@@ -1,10 +1,10 @@
 {
+  "schema": 1,
+  "notes": "Ajusta los límites propuestos a pausas cercanas usando los subtítulos disponibles. Conserva las propuestas cuando no hay marcas adecuadas. El análisis sigue siendo local y no interpreta temas ni predice viralidad.",
+  "sha256": "8737ad5dd5f46bed5bc28df90ba974d23ba0333383baad3f0b90c1e390bf8e9a",
   "packageName": "studio.cortelocal",
-  "notes": "Movimiento y encuadres por clip: narrador, contenido arriba con narrador abajo, contenido y acercamiento suave. Marca las zonas y ajusta la secuencia en Editar → Movimiento y encuadres. Propuesta por tiempo; todavía sin detección ni seguimiento automático de rostros.",
-  "versionCode": 12,
-  "bytes": 70178648,
-  "apkUrl": "https://github.com/renzocortezballardo/CorteLocal-downloads/releases/download/v0.7.0/CorteLocal.apk",
-  "sha256": "bc0343aa6ef5a4dfcc33bc8be8390d5d82db71b4a90dbcd564f2a8bbbfe2e0e5",
-  "versionName": "0.7.0",
-  "schema": 1
+  "bytes": 70124407,
+  "versionName": "0.7.1",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/renzocortezballardo/CorteLocal-downloads/releases/download/v0.7.1/CorteLocal.apk"
 }
